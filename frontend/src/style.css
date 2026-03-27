@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* tailwind-4-base */
+@theme {
+  --color-wood-50: #fcf8f5;
+  --color-wood-100: #f6ebe3;
+  --color-wood-200: #ead4c2;
+  --color-wood-300: #dcb599;
+  --color-wood-400: #ca8e68;
+  --color-wood-500: #bc7040;
+  --color-wood-600: #ad5933;
+  --color-wood-700: #90452c;
+  --color-wood-800: #753928;
+  --color-wood-900: #5e3023;
+  --color-wood-950: #23150f;
+  
+  --color-nightlight-light: #ffdca3;
+  --color-nightlight: #ffb95e;
+  --color-nightlight-glow: #ff9d00;
+  
+  --font-sans: Inter, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-wood-950 text-wood-50 antialiased font-sans m-0 p-0;
+  }
+}
